@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contactos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+
+<body>
+    <header>
+        <img class="logo" src="./Imagenes/chipas2.png" alt="Logo pão de queijo">
+        <h1>Pão de queijo</h1>
+        <div>
+            <a target="_blank" rel="noopener noreferrer" href="https://x.com/home"><img class="redes" src="./Imagenes/logotwitter.png"
+                    alt="X"></a>
+            <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/donatogsbe/"><img class="redes"
+                    src="./Imagenes/logoinstagram.png" alt="Instagram"></a>
+            <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/"><img class="redes yt" src="./Imagenes/logoyoutube.png"
+                    alt="YouTube"></a>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html" class="btn-subtle theme-warning boton-brillo">Página Principal</a>
+        <button type="button" id="btnInclusivo" class="btn-subtle theme-warning boton-brillo" aria-pressed="false"
+            onclick="alternarModoInclusivo()">Tema Oscuro</button>
+    </nav>
+
+    <section class="container my-4 contacto">
+        <div class="card tarjeta">
+            <div class="card-body p-4">
+                <h2 class="lightbrown">¡Contactanos!</h2>
+                <p>Encontrá más recetas en cualquiera de nuestras redes sociales, seguinos y dejanos comentarios!</p>
+                <div class="iconos-redes">
+                    <a target="_blank" rel="noopener noreferrer" href="https://x.com/home"><img class="redes" src="./Imagenes/logotwitter.png"
+                            alt="X"></a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/donatogsbe/"><img class="redes"
+                            src="./Imagenes/logoinstagram.png" alt="Instagram"></a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/"><img class="redes yt" src="./Imagenes/logoyoutube.png"
+                            alt="YouTube"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4589322.442681169!2d-47.90151332225164!3d-19.164776169582858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa690a165324289%3A0x112170c9379de7b3!2sMinas%20Gerais%2C%20Brasil!5e0!3m2!1ses-419!2sar!4v1790551744730!5m2!1ses-419!2sar"
+            width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <div>
+            <a target="_blank" rel="noopener noreferrer" href="https://x.com/home"><img class="redes" src="./Imagenes/logotwitter.png"
+                    alt="X"></a>
+            <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/donatogsbe/"><img class="redes"
+                    src="./Imagenes/logoinstagram.png" alt="Instagram"></a>
+            <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/"><img class="redes yt" src="./Imagenes/logoyoutube.png"
+                    alt="YouTube"></a>
+        </div>
+        <button type="button" class="btn-solid theme-warning" onclick="mostrarCreador()">Datos del creador</button>
+        <h2>Web de Mateo Reyes @donatogsbe</h2>
+    </footer>
+
+    <script>
+        function alternarModoInclusivo() {
+            const boton = document.getElementById("btnInclusivo");
+            const activo = document.body.classList.toggle("modo-oscuro");
+
+            document.documentElement.setAttribute("data-bs-theme", activo ? "dark" : "light");
+
+            boton.setAttribute("aria-pressed", activo);
+            boton.textContent = activo ? "Tema Claro" : "Tema Oscuro";
+        }
+
+        function mostrarCreador() {
+            alert(
+                "Creador del sitio\n\n" +
+                "Nombre: Mateo Reyes\n" +
+                "Instagram: @donatogsbe\n" +
+                "Proyecto: UTEC - Progamación Web\n" +
+                "Año: 2026"
+            );
+        }
+    </script>
+</body>
+
+</html>

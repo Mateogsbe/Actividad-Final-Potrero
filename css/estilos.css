@@ -1,0 +1,385 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5EBDD;
+  font-family: Arial, sans-serif;
+  margin: 0;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+body > .container {
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  background-color: rgb(75, 49, 22);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+}
+
+.redes {
+  width: 50px;
+  height: 50px;
+}
+
+.yt {
+  width: 70px;
+  height: 50px;
+}
+
+.logo {
+  border-radius: 10%;
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+}
+
+nav {
+  background-color: #3E2A1A;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px;
+}
+
+.boton-brillo {
+  transition: filter 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.boton-brillo:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 0 12px rgba(255, 193, 7, 0.8);
+  transform: translateY(-1px);
+}
+
+footer {
+  background-color: rgb(75, 49, 22);
+  color: #f1bc91;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px;
+  margin-top: auto; 
+}
+
+footer iframe {
+  width: 280px;
+  height: 160px;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+footer h2 {
+  font-size: clamp(18px, 3vw, 26px);
+  text-decoration: none;
+  text-align: center;
+}
+
+h1 {
+  color: #f1bc91;
+  font-size: clamp(26px, 6vw, 48px);
+  text-align: center;
+  text-decoration: underline;
+  background-color: #8d5707;
+  padding: 15px;
+  margin: 0;
+}
+
+h2 {
+  font-size: clamp(22px, 4vw, 32px);
+  text-decoration: underline;
+}
+
+.brown {
+  color: #6B4423;
+  text-align: center;
+}
+
+.lightbrown {
+  color: #A97C50;
+  text-align: center;
+}
+
+li {
+  color: #3E2A1A;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+p {
+  color: #6B4423;
+  font-size: 16px;
+  text-align: left;
+}
+
+
+.carousel {
+  max-width: 650px;
+  margin-inline: auto;
+  --bs-carousel-indicator-bg: #A97C50;
+  --bs-carousel-indicator-progress-bg: #6B4423;
+}
+
+.carrusel-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+#btnPlayPause {
+  font-size: 16px;
+  line-height: 1;
+}
+
+
+.tarjeta {
+  background-color: #FFFAF2;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(62, 42, 26, 0.18);
+  overflow: hidden;
+}
+
+
+.tarjeta a:not(.btn-subtle):not(.btn-solid) {
+  color: #8d5707;
+}
+
+.tarjeta iframe {
+  border-radius: 10px;
+}
+
+
+.layout-receta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+@media (min-width: 992px) {
+  .layout-receta {
+    grid-template-columns: minmax(0, 1fr) 380px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .layout-receta {
+    grid-template-columns: minmax(0, 1fr) 440px;
+  }
+}
+
+.columna-principal,
+.tutoriales {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.columna-lateral {
+  min-width: 0;
+}
+
+.tutoriales h2 {
+  margin: 0;
+  background-color: #d9c3a3;
+  color: #523e2e;
+  text-decoration: underline;
+  padding: 12px 16px;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(62, 42, 26, 0.18);
+}
+.tarjeta .video-16x9 {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.video-16x9 iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tarjeta audio {
+  display: block;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .aside-sticky {
+    position: sticky;
+    top: 16px;
+  }
+}
+
+
+.recetas-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 24px 16px;
+}
+
+.tarjeta-receta {
+  display: flex;
+  flex-direction: column;
+  width: 100%;          
+  max-width: 340px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.tarjeta-receta:hover,
+.tarjeta-receta:focus-within {
+  transform: scale(1.06);
+  box-shadow: 0 10px 24px rgba(62, 42, 26, 0.3);
+  position: relative;
+  z-index: 2;
+}
+
+.tarjeta-receta .card-img-top {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.tarjeta-receta .card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 14px;
+}
+
+.tarjeta-receta .card-title {
+  color: #6B4423;
+  font-size: 18px;
+}
+
+.tarjeta-receta .card-text {
+  font-size: 14px;
+}
+
+.tarjeta-receta .btn-subtle {
+  margin-top: auto;      
+  align-self: flex-start;
+}
+
+
+@media (min-width: 768px) {
+  .tarjeta-receta {
+    width: calc(50% - 20px);
+    max-width: 280px;
+  }
+}
+
+
+@media (min-width: 992px) {
+  .tarjeta-receta {
+    width: calc(25% - 20px);
+    max-width: 230px;
+  }
+}
+
+body.modo-oscuro {
+  background-color: #2b2118;
+}
+
+.modo-oscuro header,
+.modo-oscuro footer {
+  background-color: #1f1610;
+  color: #f0e6da;
+}
+
+.modo-oscuro nav {
+  background-color: #150f0a;
+  color: #f0e6da;
+}
+
+.modo-oscuro h1 {
+  background-color: #3d2a14;
+  color: #f1bc91;
+}
+
+.modo-oscuro h2 {
+  color: #f1bc91;
+}
+
+.modo-oscuro li,
+.modo-oscuro p {
+  color: #f0e6da;
+}
+
+.modo-oscuro .tutoriales h2 {
+  background-color: #3d2a14;
+  color: #f1bc91;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.modo-oscuro .tarjeta {
+  background-color: #3a2d22;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.modo-oscuro .tarjeta-receta:hover,
+.modo-oscuro .tarjeta-receta:focus-within {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+}
+
+.modo-oscuro a,
+.modo-oscuro .tarjeta a:not(.btn-subtle):not(.btn-solid) {
+  color: #ffcf9e;
+}
+
+.modo-oscuro .tarjeta-receta .card-title {
+  color: #f1bc91;
+}
+
+.modo-oscuro .carousel {
+  --bs-carousel-indicator-bg: #a97c50;
+  --bs-carousel-indicator-progress-bg: #f1bc91;
+}
+
+.contacto {
+  max-width: 700px;
+}
+
+.contacto h2 {
+  margin-top: 0;
+}
+
+.contacto p {
+  text-align: center;
+  font-size: 18px;
+}
+
+.iconos-redes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 16px;
+}
